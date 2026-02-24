@@ -1,0 +1,6 @@
+{
+  "name": "pegau-project",
+  "scripts": {
+    "dev": "browser-sync start --proxy \"localhost/pegaU_project\" --files \"**/*.css\" \"**/*.php\" \"**/*.js\" --no-notify --no-open"
+  }
+}
